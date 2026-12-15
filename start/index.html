@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Love Calculator &amp; Dating Guides for Adults (18+) - Afterglow</title>
-<meta name="description" content="Try a free love calculator and read simple, respectful dating and relationship tips for adults. Runs in your browser, no sign-up needed.">
+<title>Afterglow 18+ - Dating, Relationships &amp; Adult Entertainment</title>
+<meta name="description" content="Afterglow 18+ is a site for adults: dating guides, relationship tips and 18+ sponsored content. Choose where to continue.">
 <meta name="rating" content="adult">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0c0a12">
@@ -28,45 +28,15 @@
   <a class="logo" href="./">Afterglow<span>18+</span></a>
 </div></header>
 <main class="wrap">
- <div class="main post" style="max-width:760px;margin:0 auto">
-  <h1>💕 Free Love Calculator for Adults (18+)</h1>
-  <p class="lead">Enter two names and get an instant, just-for-fun love score with chemistry, communication, trust and long-term potential. Free, private and no sign-up.</p>
-  <a class="cont" href="../tools.html">Continue &rarr;<small>Explore all free dating tools &amp; quizzes</small></a>
-  <div class="tbox">
-    <label>Your name<input id="n1" maxlength="30" placeholder="e.g. Alex" autocomplete="off"></label>
-    <label>Their name<input id="n2" maxlength="30" placeholder="e.g. Sam" autocomplete="off"></label>
-    <button class="btn" id="go" type="button">Calculate love score</button>
-    <div id="out" class="out" aria-live="polite"></div>
-    <p class="fine">For entertainment only. Your answers stay in your browser and are never sent anywhere. This site is for adults aged 18 and over.</p>
-  </div>
-  <a class="cont" href="../tools.html">Continue &rarr;<small>Explore all free dating tools &amp; quizzes</small></a>
-  <h2>How the love calculator works</h2>
-  <p>The calculator turns two names into a score and four sub-scores: chemistry, communication, trust and long-term potential. The same pair of names always gives the same result, so you can compare with friends. It is made for fun and for starting conversations, not for making life decisions.</p>
-  <h2>3 respectful dating tips for adults</h2>
-  <p><strong>1. Be clear and kind.</strong> Say what you are looking for early, and listen to the answer. Honesty saves everyone time.</p>
-  <p><strong>2. Choose public, comfortable places for a first meeting.</strong> Tell a friend where you are going and keep your own transport home.</p>
-  <p><strong>3. Consent and boundaries come first.</strong> A good date respects a "no" or a "not yet" without pressure. Real compatibility comes from respect, shared values and effort from both people.</p>
-  <h2>About Afterglow</h2>
-  <p>Afterglow 18+ is an independent website with free dating tools and relationship guides for adults. We do not publish explicit material. Our main site is supported by third-party advertising, which is always labelled as an advertisement.</p>
+ <div class="main post" style="max-width:640px;margin:0 auto;text-align:center">
+  <h1>Welcome to Afterglow <span style="color:#ff5d8f">18+</span></h1>
+  <p class="lead">A website for adults (18 and over): dating guides, relationship tips and 18+ entertainment supported by sponsors. Choose what you are here for and tap Continue.</p>
+  <a class="cont" href="../index.html">Continue &rarr;<small>Want 18+ videos &amp; offers? (contains adult ads)</small></a>
+  <a class="cont" href="../category-dating.html">Continue &rarr;<small>Want to date and find a serious partner?</small></a>
+  <p class="fine">By continuing you confirm that you are 18 or older. Our main site shows third-party advertising, including ads intended for adults. Ads are always labelled as advertisements.</p>
   <p class="fine"><a href="../about.html">About</a> &middot; <a href="../privacy.html">Privacy Policy</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../contact.html">Contact</a> &middot; <a href="../18-plus.html">18+ Notice</a></p>
  </div>
 </main>
-<footer class="foot"><div class="wrap"><p class="small">You must be 18 or older to use this website. Content is general information and entertainment, not professional advice. &copy; 2026 Afterglow 18+</p></div></footer>
-<script>
-(function(){
-  function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h>>>0}
-  function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
-  document.getElementById('go').addEventListener('click',function(){
-    var a=document.getElementById('n1').value.trim().toLowerCase(),b=document.getElementById('n2').value.trim().toLowerCase();
-    var out=document.getElementById('out');
-    if(!a||!b){out.innerHTML='<p class="warn">Please enter both names.</p>';return}
-    var k=[a,b].sort().join('|'),score=45+(hash(k)%55);
-    var names=['Chemistry','Communication','Trust','Long-term potential'];
-    var html='<div class="score">'+score+'%</div><p class="verdict">'+(score>=90?'A rare spark! You two could be a seriously strong match.':score>=75?'A great match. Keep communicating and enjoy the ride.':score>=60?'Good potential. Shared effort and honesty will take you far.':'Every pair is different. Talk openly and enjoy getting to know each other.')+'</p>';
-    names.forEach(function(n,i){var v=clamp(score+(hash(k+i)%31)-15,30,100);html+='<p class="fine" style="margin:8px 0 2px">'+n+': '+v+'%</p><div style="background:#2a2336;border-radius:8px;height:10px"><div style="width:'+v+'%;height:10px;border-radius:8px;background:linear-gradient(90deg,#ff5d8f,#ff9a6b)"></div></div>'});
-    out.innerHTML=html+'<a class="cont" href="../zodiac-compatibility.html">Continue &rarr;<small>Check your zodiac compatibility next</small></a>';
-  });
-})();
-</script>
+<footer class="foot"><div class="wrap"><p class="small">You must be 18 or older to use this website. &copy; 2026 Afterglow 18+</p></div></footer>
 </body>
 </html>
