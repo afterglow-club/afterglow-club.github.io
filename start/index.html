@@ -16,6 +16,12 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+<style>
+.cont{display:block;text-align:center;margin:22px auto;max-width:420px;padding:16px 26px;border-radius:14px;font-size:20px;font-weight:800;color:#fff;background:linear-gradient(90deg,#ff3d7f,#ff8a4c);box-shadow:0 8px 24px rgba(255,61,127,.45);animation:pulse 2s ease-in-out infinite;text-decoration:none}
+.cont:hover{text-decoration:none;filter:brightness(1.1);transform:translateY(-2px)}
+.cont small{display:block;font-size:13px;font-weight:500;opacity:.9;margin-top:2px}
+@keyframes pulse{0%,100%{box-shadow:0 8px 24px rgba(255,61,127,.45)}50%{box-shadow:0 8px 34px rgba(255,138,76,.75)}}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap bar">
@@ -25,6 +31,7 @@
  <div class="main post" style="max-width:760px;margin:0 auto">
   <h1>💕 Free Love Calculator for Adults (18+)</h1>
   <p class="lead">Enter two names and get an instant, just-for-fun love score with chemistry, communication, trust and long-term potential. Free, private and no sign-up.</p>
+  <a class="cont" href="../tools.html">Continue &rarr;<small>Explore all free dating tools &amp; quizzes</small></a>
   <div class="tbox">
     <label>Your name<input id="n1" maxlength="30" placeholder="e.g. Alex" autocomplete="off"></label>
     <label>Their name<input id="n2" maxlength="30" placeholder="e.g. Sam" autocomplete="off"></label>
@@ -32,6 +39,7 @@
     <div id="out" class="out" aria-live="polite"></div>
     <p class="fine">For entertainment only. Your answers stay in your browser and are never sent anywhere. This site is for adults aged 18 and over.</p>
   </div>
+  <a class="cont" href="../tools.html">Continue &rarr;<small>Explore all free dating tools &amp; quizzes</small></a>
   <h2>How the love calculator works</h2>
   <p>The calculator turns two names into a score and four sub-scores: chemistry, communication, trust and long-term potential. The same pair of names always gives the same result, so you can compare with friends. It is made for fun and for starting conversations, not for making life decisions.</p>
   <h2>3 respectful dating tips for adults</h2>
@@ -56,7 +64,7 @@
     var names=['Chemistry','Communication','Trust','Long-term potential'];
     var html='<div class="score">'+score+'%</div><p class="verdict">'+(score>=90?'A rare spark! You two could be a seriously strong match.':score>=75?'A great match. Keep communicating and enjoy the ride.':score>=60?'Good potential. Shared effort and honesty will take you far.':'Every pair is different. Talk openly and enjoy getting to know each other.')+'</p>';
     names.forEach(function(n,i){var v=clamp(score+(hash(k+i)%31)-15,30,100);html+='<p class="fine" style="margin:8px 0 2px">'+n+': '+v+'%</p><div style="background:#2a2336;border-radius:8px;height:10px"><div style="width:'+v+'%;height:10px;border-radius:8px;background:linear-gradient(90deg,#ff5d8f,#ff9a6b)"></div></div>'});
-    out.innerHTML=html;
+    out.innerHTML=html+'<a class="cont" href="../zodiac-compatibility.html">Continue &rarr;<small>Check your zodiac compatibility next</small></a>';
   });
 })();
 </script>
