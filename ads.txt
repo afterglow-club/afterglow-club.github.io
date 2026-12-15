@@ -1,0 +1,1 @@
+# ads.txt: add the lines your ad networks give you (each network shows its own line in its dashboard).
