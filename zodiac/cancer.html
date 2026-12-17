@@ -22,14 +22,14 @@
 var K='ag18',v=null;try{v=localStorage.getItem(K)}catch(e){}
 function blocked(){
   try{window.stop()}catch(e){}
-  document.documentElement.innerHTML='<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Access denied</title></head><body style="margin:0;background:#0c0a12;color:#fff;font-family:system-ui,Arial,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center;padding:24px"><div><div style="font-size:64px">&#128286;</div><h1 style="margin:8px 0">Access denied</h1><p style="opacity:.8;max-width:380px">This website is strictly for adults aged 18 and over.</p></div></body>';
+  document.documentElement.innerHTML='<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Access denied</title></head><body style="margin:0;background:#0c0a12;color:#fff;font-family:system-ui,Arial,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center;padding:24px"><div><div style="font-size:64px">&#128286;</div><h1 style="margin:8px 0">Access denied</h1><p style="opacity:.8;max-width:380px">This website is strictly for adults aged 18 and over.</p><p style="margin-top:18px"><a href="javascript:location.reload()" style="color:#ff8aa8;font-size:14px">Pressed by mistake? Tap here to go back</a></p></div></body>';
   setTimeout(function(){location.replace('https://www.google.com/')},2500);
 }
-if(v==='no'){blocked();return}
+if(v==='no'){try{localStorage.removeItem(K)}catch(e){}}
 if(v==='yes')return;
 document.write('<style id="agst">html.agl,html.agl body{overflow:hidden!important;height:100%}#ag{position:fixed;inset:0;z-index:2147483647;background:radial-gradient(circle at 50% 20%,#3b1030,#0c0a12 70%);display:flex;align-items:center;justify-content:center;padding:20px;font-family:system-ui,Arial,sans-serif;color:#fff;text-align:center}#ag .b{max-width:440px;width:100%;background:#15111f;border:1px solid #3a2d52;border-radius:20px;padding:30px 24px;box-shadow:0 20px 60px rgba(0,0,0,.6)}#ag .n{font-size:54px;font-weight:900;color:#ff3d7f;line-height:1}#ag h1{font-size:24px;margin:10px 0 6px}#ag p{opacity:.8;font-size:14px;margin:0 0 18px;line-height:1.5}#ag button{display:block;width:100%;padding:15px;border-radius:12px;border:0;font-size:17px;font-weight:800;cursor:pointer;margin-top:10px}#ag .y{background:linear-gradient(90deg,#ff3d7f,#ff8a4c);color:#fff}#ag .c{background:#2a2238;color:#cbbfe0;font-weight:600}</style>');
 document.documentElement.className+=' agl';
-window.addEventListener('click',function(e){var t=e.target;if(t&&t.closest&&t.closest('#ag .c')){e.stopImmediatePropagation();e.preventDefault();try{localStorage.setItem(K,'no')}catch(x){}blocked();}},true);
+window.addEventListener('click',function(e){var t=e.target;if(t&&t.closest&&t.closest('#ag .c')){e.stopImmediatePropagation();e.preventDefault();blocked();}},true);
 window.addEventListener('DOMContentLoaded',function(){
   var d=document.createElement('div');d.id='ag';
   d.innerHTML='<div class="b"><div class="n">18+</div><h1>Adults only</h1><p>This website contains content and advertising intended for adults. You must be 18 years or older to enter.</p><button class="y" id="agy">I am 18 or older &mdash; Enter</button><button class="c" id="agn">I am under 18 &mdash; Leave</button></div>';
@@ -70,7 +70,14 @@ window.addEventListener('DOMContentLoaded',function(){
   <a class="srch" href="../search.html" aria-label="Search">&#128269;</a>
   <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
   <nav id="nav"><a href="../index.html">Home</a><a href="../tools.html">Free Tools</a><a href="../zodiac-signs.html">Zodiac</a><a href="../category-dating.html">Dating</a><a href="../category-relationships.html">Relationships</a><a href="../category-nightlife.html">Nightlife</a><a href="../category-lifestyle.html">Lifestyle</a></nav></div></header>
-<div class="wrap"><div class="ad ad-header"><span class="adl">Advertisement</span><a href="https://uplcm.com/4/12505051" target="_blank" rel="sponsored nofollow noopener" style="display:block;text-align:center;padding:14px 18px;border-radius:12px;background:linear-gradient(135deg,#e0245e,#ff7a45);color:#fff;font-weight:700;font-size:16px;text-decoration:none">&#9654; 18+ Video</a></div></div>
+<div class="wrap"><div class="ad ad-header"><span class="adl">Advertisement</span><style>
+.chs{display:flex;gap:10px;max-width:760px;margin:0 auto}
+.chs a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 8px;border-radius:14px;color:#fff;text-decoration:none;font-weight:800;font-size:17px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.35);animation:chp 2s ease-in-out infinite}
+.chs a small{font-size:11.5px;font-weight:500;opacity:.92;margin-top:3px}
+.chs .g{background:linear-gradient(135deg,#ff3d7f,#ff8a4c)}.chs .b{background:linear-gradient(135deg,#2563eb,#7c3aed)}
+.chs a:hover{text-decoration:none;filter:brightness(1.12)}
+@keyframes chp{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+</style><div class="chs"><a class="g" href="https://uplcm.com/4/12505051" target="_blank" rel="sponsored nofollow noopener">&#128105; Chat with Girls<small>Adults 18+ &bull; Sponsored partner</small></a><a class="b" href="https://uplcm.com/4/12505051" target="_blank" rel="sponsored nofollow noopener">&#128104; Chat with Boys<small>Adults 18+ &bull; Sponsored partner</small></a></div></div></div>
 <main class="wrap">
  <p class="crumb"><a href="../index.html">Home</a> / <a href="../zodiac-signs.html">Zodiac</a> / Cancer</p>
  <div class="layout"><article class="main post">
