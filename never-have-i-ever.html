@@ -39,6 +39,28 @@ window.addEventListener('DOMContentLoaded',function(){
 });
 })();
 </script>
+<script>
+(function(){
+var ua=navigator.userAgent||'';
+var inapp=/FBAN|FBAV|FB_IAB|FBIOS|Instagram|Snapchat|TikTok|musical_ly|Pinterest|Line\/|Twitter|;\s*wv\)/i.test(ua);
+if(!inapp)return;
+try{if(sessionStorage.getItem('iabx')==='1')return}catch(e){}
+var android=/Android/i.test(ua);
+window.addEventListener('DOMContentLoaded',function(){
+  var u=location.host+location.pathname+location.search;
+  var d=document.createElement('div');d.id='iab';
+  var css='background:#1a1030;border-bottom:1px solid #ff4fa3;color:#fff;font:14px/1.35 system-ui,sans-serif;padding:10px 12px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;position:relative;z-index:50';
+  d.setAttribute('style',css);
+  var msg=android?'You are in an in-app browser. Open this page in Chrome for the full experience.':'You are in an in-app browser. Tap the menu (\u22EF or share icon) and choose "Open in Browser" or "Open in Safari" for the full experience.';
+  var h='<span style="flex:1;min-width:200px">'+msg+'</span>';
+  if(android){h+='<a id="iabo" href="intent://'+u+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(location.href)+';end" style="background:linear-gradient(90deg,#ff4fa3,#8b5cf6);color:#fff;border-radius:8px;padding:8px 14px;font-weight:700;text-decoration:none">Open in Chrome</a>';}
+  h+='<button id="iabx" aria-label="Close" style="background:none;border:0;color:#fff;font-size:22px;line-height:1;cursor:pointer">&times;</button>';
+  d.innerHTML=h;
+  document.body.insertBefore(d,document.body.firstChild);
+  document.getElementById('iabx').onclick=function(){d.remove();try{sessionStorage.setItem('iabx','1')}catch(e){}};
+});
+})();
+</script>
 <style>
 .pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:6px auto;max-width:760px}
 .pg a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:150px;padding:14px;border-radius:14px;color:#fff;text-decoration:none;text-align:left;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .15s}
@@ -83,6 +105,7 @@ window.addEventListener('DOMContentLoaded',function(){
  <div class="layout"><div class="main post">
   <h1>🍸 Never Have I Ever 18+: Party, Dating and Travel Statements</h1><p class="lead">Free Never Have I Ever statements for adults in three categories: party, dating, and travel and nightlife.</p>
   <div id="tool" data-tool="nhie"></div><noscript><p>Please enable JavaScript to use this tool.</p></noscript>
+  <p class="next"><a class="btn" href="love-calculator.html">Next free tool: Love Calculator &rarr;</a></p>
   <div class="ad ad-toolresult" style="min-height:250px"><span class="adl">Advertisement</span><a href="https://uplcm.com/4/12505051" target="_blank" rel="sponsored nofollow noopener" style="display:block;text-align:center;padding:14px 18px;border-radius:12px;background:linear-gradient(135deg,#6a11cb,#e0245e);color:#fff;font-weight:700;font-size:16px;text-decoration:none">&#9654; 18+ Video (Sponsored)</a></div>
   <p>Never Have I Ever is an easy game for groups: someone reads a statement, and everyone who has done it puts a finger down or takes a point. It is a quick way to learn funny stories about friends and dates.</p><p>The statements here cover parties, dating and travel. They are suggestive of real life without being explicit, which keeps the game fun in mixed groups.</p><p>Make the evening better with <a href="truth-or-dare.html">Truth or Dare</a> or one of our <a href="date-idea-generator.html">date ideas</a>.</p>
   <div class="ad ad-toolbottom" style="min-height:250px"><span class="adl">Advertisement</span><a href="https://uplcm.com/4/12505051" target="_blank" rel="sponsored nofollow noopener" style="display:block;text-align:center;padding:14px 18px;border-radius:12px;background:linear-gradient(135deg,#e0245e,#ff7a45);color:#fff;font-weight:700;font-size:16px;text-decoration:none">&#128286; 18+ Sponsored Offers</a>
