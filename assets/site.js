@@ -1,7 +1,7 @@
 (function(){
   var gate=document.getElementById('agegate'),KEY='afterglow_18_ok';
   function ok(){try{return localStorage.getItem(KEY)==='1'}catch(e){return false}}
-  if(gate&&!ok()){gate.hidden=false;document.body.classList.add('locked');}
+  /* age gate removed on Ali's request: gate stays hidden */
   var yes=document.getElementById('ageyes');
   if(yes)yes.addEventListener('click',function(){try{localStorage.setItem(KEY,'1')}catch(e){}gate.hidden=true;document.body.classList.remove('locked');});
   var b=document.getElementById('burger'),n=document.getElementById('nav');
